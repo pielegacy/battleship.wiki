@@ -1,5 +1,3 @@
-# Team & Title Details
-
 ## Team
 
 1. Alex Billson
