@@ -1,5 +1,5 @@
 # Overview
-![Batlleship field](https://swindp1.slack.com/files/martin_lim/F4LC6LEJ3/game_screen.png)
+![Batlleship field](https://s14.postimg.org/6zvlrgq35/ships.png)
 
 Each player will have their own field of 10X10 where they can place their battleships. Each player takes each turn to launch a missile into one of coordinate or location in the enemy player field. There will be a mark left for a miss or a hit so player may not hit the same place twice.
 
