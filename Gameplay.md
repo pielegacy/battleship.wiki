@@ -1,4 +1,6 @@
 # Overview
+![Batlleship field](https://swindp1.slack.com/files/martin_lim/F4LC6LEJ3/game_screen.png)
+
 Each player will have their own field of 10X10 where they can place their battleships. Each player takes each turn to launch a missile into one of coordinate or location in the enemy player field. There will be a mark left for a miss or a hit so player may not hit the same place twice.
 
 # Winning 
@@ -20,7 +22,7 @@ Each player will have 5 type of battleship each which are:
 * Battleship
 * Cruiser
 * Submarine
-* Destroyer
+* Patrol Ship
 
 ## Mark
 
