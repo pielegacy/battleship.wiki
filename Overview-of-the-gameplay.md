@@ -6,6 +6,3 @@ The game will be playable on PC (we hope to bring a mobile version should time a
 
 ## Visual Style
 A lightweight and minimalistic aesthetic allows for easy play.
-
-## Audio Style
-
