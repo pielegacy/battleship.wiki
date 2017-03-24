@@ -6,3 +6,4 @@
     - [Game Screen & Flow](https://github.com/pielegacy/battleship/wiki/Game-Screen-&-Flow)
     - [Assets](https://github.com/pielegacy/battleship/wiki/Assets)
 - **Development Documents**
+    - [Functional Issues Compilation](https://github.com/pielegacy/battleship/wiki/Functional-Issues-Compilation)
