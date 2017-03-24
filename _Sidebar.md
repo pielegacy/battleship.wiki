@@ -1,0 +1,8 @@
+- **Game Design Document**
+    - [Team & Title Details](https://github.com/pielegacy/battleship/wiki/Team-&-Title-Details)
+    - [Gameplay Overview](https://github.com/pielegacy/battleship/wiki/Overview-of-the-gameplay)
+    - [Gameplay Mechanics](https://github.com/pielegacy/battleship/wiki/Gameplay)
+    - [User Inteface](https://github.com/pielegacy/battleship/wiki/User-Interface)
+    - [Game Screen & Flow](https://github.com/pielegacy/battleship/wiki/Game-Screen-&-Flow)
+    - [Assets](https://github.com/pielegacy/battleship/wiki/Assets)
+- **Development Documents**
