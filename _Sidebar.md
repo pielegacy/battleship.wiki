@@ -7,4 +7,4 @@
     - [Assets](https://github.com/pielegacy/battleship/wiki/Assets)
 - **Development Documents**
     - [Functional Issues Compilation](https://github.com/pielegacy/battleship/wiki/Functional-Issues-Compilation)
-    - [Modules and Desciption](https://github.com/pielegacy/battleship.wiki.git)
+    - [Modules and Description](https://github.com/pielegacy/battleship.wiki.git)
